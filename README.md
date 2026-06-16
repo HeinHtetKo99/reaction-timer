@@ -1,19 +1,40 @@
-# reaction_timer
+# Reaction Timer
 
-## Project setup
-```
+Vue 3 reaction time game — wait for green, click fast, and measure your reflexes.
+
+## How to Play
+
+1. Click **Start Game**
+2. Wait for the block to turn **green** (don't click too early!)
+3. Click as fast as you can when it appears
+4. See your reaction time and tier rating
+
+## Score Tiers
+
+| Time | Rating |
+|------|--------|
+| Under 300ms | Lightning |
+| Under 600ms | Solid |
+| 600ms+ | Keep Going |
+
+## Tech Stack
+
+- Vue 3
+- Vue CLI
+
+## Getting Started
+
+```bash
+# Install dependencies
 npm install
-```
 
-### Compiles and hot-reloads for development
-```
+# Run development server
 npm run serve
-```
 
-### Compiles and minifies for production
-```
+# Build for production
 npm run build
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## License
+
+MIT
