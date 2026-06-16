@@ -2,6 +2,8 @@
 
 Vue 3 reaction time game — wait for green, click fast, and measure your reflexes.
 
+**Live Demo:** [https://reaction-timer-opal.vercel.app/](https://reaction-timer-opal.vercel.app/)
+
 ## How to Play
 
 1. Click **Start Game**
